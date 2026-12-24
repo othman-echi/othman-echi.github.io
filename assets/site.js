@@ -590,9 +590,12 @@ function renderPublications() {
     return matchesFilter && (!query || haystack.includes(query));
   });
 
-  status.textContent = `${items.length} publication${items.length === 1 ? "" : "s"} shown`;
+  const limit = state.limit || 6;
+  const more = document.getElementById("morePapers");
+  more.hidden = items.length <= limit;
+  status.textContent = items.length ? `Showing ${Math.min(limit,items.length)} of ${items.length} selected publications` : "No matching papers. Try a different keyword or topic.";
 
-  list.innerHTML = items.map((publication) => `
+  list.innerHTML = items.slice(0,limit).map((publication) => `
     <article class="publication">
       <time datetime="${publication.year}">${publication.year}</time>
       <div>
@@ -745,17 +748,22 @@ function initNavigation() {
 }
 
 function initPublicationControls() {
+  const more = document.createElement("button");
+  more.id="morePapers";
+  more.textContent="Show more publications ↓";
+  qs("#publicationList").after(more);
+  more.onclick=()=>{state.limit=(state.limit||6)+12;renderPublications()};
   const search = qs("#publicationSearch");
   if (search) {
     search.addEventListener("input", (event) => {
-      state.query = event.target.value;
+      state.limit=6; state.query = event.target.value;
       renderPublications();
     });
   }
 
   qsa(".filter").forEach((button) => {
     button.addEventListener("click", () => {
-      state.filter = button.dataset.filter;
+      state.limit=6; state.filter = button.dataset.filter;
       qsa(".filter").forEach((item) => item.classList.toggle("active", item === button));
       renderPublications();
     });
@@ -763,7 +771,7 @@ function initPublicationControls() {
 }
 
 function init() {
-  qsa(".section:not(.intro):not(.publications), .research-item, .service-grid article, .timeline article, .contact-panel, .news-item")
+  qsa(".research-item, .service-grid article, .timeline article, .contact-panel, .news-item")
     .forEach((item) => item.setAttribute("data-reveal", ""));
 
   const yearEl = qs("#currentYear");
@@ -777,7 +785,7 @@ function init() {
   initPublicationControls();
   renderPublications();
   observeReveals();
-  animateFacts();
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) animateFacts();
   setHeaderState();
   setActiveNav();
 

@@ -7,8 +7,10 @@
   <meta name="author" content="Othman Echi">
   <title>Othman Echi | Professor of Mathematics</title>
   <link rel="stylesheet" href="assets/site.css?v=20261205-chapter-panels">
-  <script defer src="assets/site.js?v=20261107"></script>
+  <script defer src="assets/site.js?v=academic1"></script>
   <script defer src="assets/course-analytics.js?v=20260919-en"></script>
+  <link rel="stylesheet" href="assets/academic.css">
+  <script defer src="assets/geometry.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -16,85 +18,47 @@
 
   <header class="site-header" data-header>
     <a class="brand" href="#top" aria-label="Othman Echi homepage">
-      <span class="brand-mark">OE</span>
-      <span>
-        <strong>Othman Echi</strong>
-        <small>Professor of Mathematics</small>
-      </span>
-    </a>
+      <span class="seal">OE</span><strong>Othman Echi</strong></a>
 
     <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle>
       <span></span><span></span><span></span>
     </button>
 
-    <nav class="site-nav" data-nav>
-      <a href="#research">Research</a>
-      <a href="#publicationList">Publications</a>
-      <a href="#teaching">Teaching</a>
-      <a href="#student-ranks">Students</a>
-      <a href="#service">Service</a>
-      <a href="https://drive.google.com/drive/folders/1UjDDTHxBOWgyOfvKD9Ov06tSq1WuuK6s?usp=sharing" rel="noopener">Combinatorics-LSM1</a>
-      <a href="https://drive.google.com/drive/folders/14zMOgdNLsMqSFA5qNI2-kKv99u6Kudml?usp=sharing" rel="noopener">General Topology-LMI3</a>
-      <a class="nav-register" href="echiboard/">EchiBoard</a>
-      <a href="#contact">Contact</a>
+    <nav class="site-nav" data-nav aria-label="Main">
+      <a href="#research">Research</a><a href="#publications">Publications</a>
+      <a href="#courses">Teaching</a><a href="#student-ranks">Students</a>
+      <a href="#service">Service</a><a href="#contact">Contact</a>
+      <a class="portal" href="echiboard/">EchiBoard ↗</a>
     </nav>
   </header>
 
   <main id="main">
-    <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="hero-bg" aria-hidden="true"></div>
-      <div class="hero-content">
-        <p class="eyebrow">University of Tunis El Manar, Tunisia</p>
+    <section class="opening" id="top" aria-labelledby="hero-title">
+    <div class="spread">
+      <div class="bio">
+        <p class="overline">University of Tunis El Manar</p>
         <h1 id="hero-title">Othman Echi</h1>
-        <p class="hero-role">Professor of Mathematics</p>
-        <p class="hero-copy">
-          Research in category theory, combinatorics on words,
-          commutative algebra, foliation theory, general topology,
-          mathematical inequalities, number theory, and theoretical
-          computer science.
-        </p>
-        <div class="hero-actions" aria-label="Primary links">
-          <a class="button ghost" href="https://drive.google.com/drive/folders/1UjDDTHxBOWgyOfvKD9Ov06tSq1WuuK6s?usp=sharing" rel="noopener">Combinatorics-LSM1</a>
-          <a class="button ghost" href="https://drive.google.com/drive/folders/14zMOgdNLsMqSFA5qNI2-kKv99u6Kudml?usp=sharing" rel="noopener">General Topology-LMI3</a>
-          <a class="button ghost" href="#publicationList">View Publications</a>
-          <a class="button ghost" href="#student-ranks">Student Ranks</a>
-          <a class="button ghost" href="echiboard/">EchiBoard</a>
-        </div>
-        <div class="chapter-panels">
-        <aside class="chapter-panel" aria-labelledby="chapter-panel-title">
-          <h2 id="chapter-panel-title">General Topology Chapters html files</h2>
-          <a href="Chap1_Esp_Metrique_LMI3.html" lang="fr">Chapitre 1 : Des espaces topologiques aux espaces m&eacute;triques <span aria-hidden="true">&rarr;</span></a>
-          <a href="Chap2_Esp_Metrique_Complets_LMI3.html" lang="fr">Chapitre 2 : Espaces m&eacute;triques complets <span aria-hidden="true">&rarr;</span></a>
-          <a href="Chap3_Esp_Connexes_LMI3.html" lang="fr">Chapitre 3 : Espaces connexes <span aria-hidden="true">&rarr;</span></a>
-        </aside>
-        <aside class="chapter-panel" aria-labelledby="combinatorics-panel-title">
-          <h2 id="combinatorics-panel-title">LSM1-Combionatorics Chapters html files</h2>
-          <a href="Combinatoire_LSM1_Chapitre3.html" lang="fr">Chapitre 3 : Fonctions g&eacute;n&eacute;ratrices et relations de r&eacute;currence <span aria-hidden="true">&rarr;</span></a>
-        </aside>
-        </div>
-        <dl class="hero-facts" aria-label="Research summary">
-          <div><dt data-count="72">72</dt><dd>publications</dd></div>
-          <div><dt data-count="11">11</dt><dd>doctoral students</dd></div>
-          <div><dt data-count="38">38</dt><dd>years of teaching</dd></div>
-          <div class="visitor-stat">
-            <dt>
-              <img
-                class="visitor-counter"
-                src="https://views-counter.vercel.app/badge?pageId=othman-echi.github.io&amp;type=unique&amp;label=Visitors"
-                alt="Visitor counter"
-                loading="eager">
-            </dt>
-            <dd>Number of Visitors</dd>
-          </div>
-        </dl>
+        <p class="role">Professor of Mathematics</p>
+        <p class="summary">I study number theory, commutative algebra, topology, combinatorics on words and mathematical inequalities at the Faculty of Sciences of Tunis.</p>
+        <div class="actions"><a href="#publications">Explore publications <span>→</span></a><a href="assets/Othman_Echi_CV.pdf"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 2h9l5 5v15H5zM14 2v6h5M8 12h8M8 16h6"/></svg>View CV</a></div>
       </div>
+      <figure class="geometry">
+        <canvas id="surface" aria-label="Rotating mathematical knot"></canvas>
+        <figcaption><button id="prev" aria-label="Previous knot">←</button><span id="knot" aria-live="polite">Trefoil knot</span><button id="next" aria-label="Next knot">→</button><button id="motion" aria-label="Pause rotation">Ⅱ</button></figcaption>
+      </figure>
+    </div>
+    <dl class="metrics hero-facts"><div><dt data-count="72">72</dt><dd>Publications</dd></div><div><dt data-count="11">11</dt><dd>Doctoral students</dd></div><div><dt data-count="38">38</dt><dd>Years of teaching</dd></div></dl>
+    </section>
+    <section class="section resources" id="courses">
+      <div class="course-head"><h2>Course materials</h2><a href="#teaching">Teaching &amp; supervision ↓</a></div>
+      <div class="shelves"><details><summary><span>LSM1</span>Combinatorics</summary><div><a href="https://drive.google.com/drive/folders/1UjDDTHxBOWgyOfvKD9Ov06tSq1WuuK6s?usp=sharing">Course folder ↗</a><a href="Combinatoire_LSM1_Chapitre3.html" lang="fr">Chapitre 3 : Fonctions g&eacute;n&eacute;ratrices et relations de r&eacute;currence <span aria-hidden="true">&rarr;</span></a></div></details><details><summary><span>LMI3</span>General Topology</summary><div><a href="https://drive.google.com/drive/folders/14zMOgdNLsMqSFA5qNI2-kKv99u6Kudml?usp=sharing">Course folder ↗</a><a href="Chap1_Esp_Metrique_LMI3.html" lang="fr">Chapitre 1 : Des espaces topologiques aux espaces m&eacute;triques <span aria-hidden="true">&rarr;</span></a><a href="Chap2_Esp_Metrique_Complets_LMI3.html" lang="fr">Chapitre 2 : Espaces m&eacute;triques complets <span aria-hidden="true">&rarr;</span></a><a href="Chap3_Esp_Connexes_LMI3.html" lang="fr">Chapitre 3 : Espaces connexes <span aria-hidden="true">&rarr;</span></a></div></details></div>
     </section>
 
     <section class="section intro" aria-label="Profile">
       <div class="section-grid">
         <div>
-          <p class="section-kicker">Profile</p>
-          <h2>Number theory, algebra, topology, words, and inequalities.</h2>
+          <img class="portrait" src="assets/othman-echi-photo.jpg" alt="Othman Echi" loading="lazy"><p class="section-kicker">Profile</p>
+          <h2>Academic profile</h2>
         </div>
         <div class="intro-text">
           <p>
@@ -228,10 +192,10 @@
       <div class="section-heading wide">
         <div>
           <p class="section-kicker">Publications</p>
-          <h2>Selected publications by research area</h2>
+          <h2>Selected publications</h2>
         </div>
         <p>
-          A compact searchable list organized by the research topics selected from the CV.
+          Search by title, journal, coauthor or year, or select a research area.
         </p>
       </div>
 
@@ -755,7 +719,7 @@
     <section class="section split" id="teaching">
       <div>
         <p class="section-kicker">Teaching and Supervision</p>
-        <h2>Graduate teaching, supervision, and former students' academic ranks.</h2>
+        <h2>Teaching and supervision</h2>
       </div>
       <div class="timeline">
         <article class="timeline-highlight">
@@ -969,8 +933,12 @@
   </main>
 
   <footer class="site-footer">
-    <p>&copy; 2026 Othman Echi. Last updated 29 November 2026.</p>
-    <a href="#top">Back to top</a>
+    <p>&copy; 2026 Othman Echi.</p>
+    <img
+                class="visitor-counter"
+                src="https://views-counter.vercel.app/badge?pageId=othman-echi.github.io&amp;type=unique&amp;label=Visitors"
+                alt="Visitor counter"
+                loading="eager"><a href="#top">Back to top</a>
   </footer>
 </body>
 </html>
